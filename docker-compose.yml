@@ -1,0 +1,43 @@
+version: "3.9"
+
+services:
+  wordpress:
+    image: wordpress:6.8.2-php8.2-apache
+    container_name: wordpress
+    restart: always
+    ports:
+      - "8080:80"
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_USER: garage-door-admin
+      WORDPRESS_DB_PASSWORD: garage-door-pass
+      WORDPRESS_DB_NAME: garage_door_db
+    volumes:
+      - ./:/var/www/html
+      - ./php-config/uploads.ini:/usr/local/etc/php/conf.d/uploads.ini # mount php.ini override
+    user: "1000:1000"
+
+  db:
+    image: mysql:5.7
+    container_name: mysql
+    restart: always
+    environment:
+      MYSQL_DATABASE: garage_door_db
+      MYSQL_USER: garage-door-admin
+      MYSQL_PASSWORD: garage-door-pass
+      MYSQL_ROOT_PASSWORD: root_pass
+    volumes:
+      - db_data:/var/lib/mysql
+
+  phpmyadmin:
+    image: phpmyadmin/phpmyadmin
+    container_name: phpmyadmin
+    restart: always
+    ports:
+      - "8081:80"
+    environment:
+      PMA_HOST: db
+      MYSQL_ROOT_PASSWORD: root_pass
+
+volumes:
+  db_data:

@@ -1,0 +1,54 @@
+# --- WordPress core (don't track core) ---
+wp-admin/
+wp-includes/
+
+# --- wp-content: ignore by default, opt-in what we need ---
+wp-content/*
+!wp-content/themes/
+!wp-content/mu-plugins/
+
+# Keep only the Divi Child theme (support both common casings)
+wp-content/themes/*
+!wp-content/themes/Divi-Child/
+!wp-content/themes/divi-child/
+
+# Keep all mu-plugins
+# (already included above via !wp-content/mu-plugins/)
+# Optionally ignore compiled assets within mu-plugins if any:
+# wp-content/mu-plugins/**/dist/
+
+# Exclude uploads and other transient content
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/et-cache/
+wp-content/wflogs/
+wp-content/backups/
+wp-content/*-cache/
+
+# --- Project config you want tracked ---
+!config/
+
+# --- Database data (MySQL volume) ---
+db_data/
+
+# --- Docker ---
+*.log
+docker-entrypoint.sh
+
+# --- OS / Editor files ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.bak
+.idea/
+.vscode/
+
+# --- Node / Composer (dependency directories only) ---
+node_modules/
+vendor/
+
+# Keep Composer manifests if you use them (tracked by default)
+# composer.json
+# composer.lock
