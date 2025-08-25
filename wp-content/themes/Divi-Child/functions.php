@@ -37,7 +37,6 @@ function acf_map_url_shortcode( $atts ) {
 add_shortcode( 'acf_map_url', 'acf_map_url_shortcode' ); 
 
 add_filter('wp_get_attachment_image_attributes', function ($attr, $attachment, $size) {
-    // If something already set alt, leave it.
     if (!empty($attr['alt'])) return $attr;
 
     $post_id = get_the_ID();
@@ -67,7 +66,6 @@ add_filter('wp_get_attachment_image_attributes', function ($attr, $attachment, $
         }
     }
 
-    // Final fallback: use the parent post title if still empty
     if ($found_alt === '') {
         $found_alt = get_the_title($post_id);
     }
@@ -76,6 +74,13 @@ add_filter('wp_get_attachment_image_attributes', function ($attr, $attachment, $
     return $attr;
 }, 10, 3);
 
+add_action('admin_head', function () {
+    echo '<style>
+        .updated.fade p:has(a[href*="woo-options-da"]) {
+            display: none !important;
+        }
+    </style>';
+});
 
 // Load custom schema logic
 require_once get_stylesheet_directory() . '/custom-schema.php';
