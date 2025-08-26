@@ -52,3 +52,4 @@ vendor/
 # Keep Composer manifests if you use them (tracked by default)
 # composer.json
 # composer.lock
+index.php
