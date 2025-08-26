@@ -2,7 +2,7 @@ version: "3.9"
 
 services:
   wordpress:
-    image: wordpress:6.8.2-php8.2-apache
+    build: .
     container_name: wordpress
     restart: always
     ports:
@@ -14,8 +14,10 @@ services:
       WORDPRESS_DB_NAME: garage_door_db
     volumes:
       - ./:/var/www/html
-      - ./php-config/uploads.ini:/usr/local/etc/php/conf.d/uploads.ini # mount php.ini override
+      - ./php-config/uploads.ini:/usr/local/etc/php/conf.d/uploads.ini
     user: "1000:1000"
+    depends_on:
+      - db
 
   db:
     image: mysql:5.7
@@ -38,14 +40,6 @@ services:
     environment:
       PMA_HOST: db
       MYSQL_ROOT_PASSWORD: root_pass
-
-  wpcli:
-    image: wordpress:cli
-    container_name: wpcli
-    volumes:
-      - ./:/var/www/html
-    depends_on:
-      - wordpress
 
 volumes:
   db_data:
