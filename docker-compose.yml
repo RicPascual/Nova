@@ -39,5 +39,13 @@ services:
       PMA_HOST: db
       MYSQL_ROOT_PASSWORD: root_pass
 
+  wpcli:
+    image: wordpress:cli
+    container_name: wpcli
+    volumes:
+      - ./:/var/www/html
+    depends_on:
+      - wordpress
+
 volumes:
   db_data:
