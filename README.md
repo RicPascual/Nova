@@ -42,7 +42,11 @@ It uses **Docker** for local development and supports migration between local an
    docker compose up
    ```
 
-2. Open [http://localhost:8080](http://localhost:8080) and complete WordPress setup.
+2. Open [http://localhost:8080](http://localhost:8080) and login with this credential.
+   ```
+      username: admin
+      password: admin
+   ```
 3. Install **WP All-in-One Migration** plugin.
 4. From the **remote site (staging or production)**:
 
