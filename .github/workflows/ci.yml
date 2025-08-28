@@ -1,0 +1,57 @@
+name: CI Pipeline
+
+on:
+  push:
+    branches: 
+      - development
+      - staging
+      - production
+  pull_request:
+    branches: 
+      - development
+      - staging
+      - production
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: List all files
+        run: ls -R
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Start services via docker compose
+        run: docker compose up -d --build
+
+      - name: Wait for WordPress to be ready
+        run: |
+          echo "Waiting for WordPress..."
+          for i in {1..10}; do
+            if curl -s http://localhost:8080 | grep -q "WordPress"; then
+                echo "WordPress is ready!"
+                exit 0
+            else
+                echo "Waiting..."
+                sleep 5
+            fi
+          done
+          echo "WordPress is not ready after 10 attempts."
+          exit 1
+
+      - name: Check WordPress container status
+        run: docker ps | grep wordpress
+
+      - name: Set up PHP
+        run: sudo apt-get update && sudo apt-get install -y php-cli
+
+      - name: PHP Syntax Check
+        run: find . -name "*.php" -exec php -l {} \;
+
+      - name: Tear down
+        run: docker compose down

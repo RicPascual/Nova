@@ -1,4 +1,3 @@
-version: "3.9"
 
 services:
   wordpress:
@@ -18,6 +17,7 @@ services:
     user: "1000:1000"
     depends_on:
       - db
+
 
   db:
     image: mysql:5.7

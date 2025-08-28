@@ -34,7 +34,7 @@ db_data/
 
 # --- Docker ---
 *.log
-docker-entrypoint.sh
+#docker-entrypoint.sh
 
 # --- OS / Editor files ---
 .DS_Store
