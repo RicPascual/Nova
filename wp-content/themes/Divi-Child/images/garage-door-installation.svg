@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="newDoorGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#dbeafe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#bfdbfe;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="installGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#059669;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f8fafc"/>
+  
+  <!-- Garage Structure -->
+  <rect x="50" y="80" width="300" height="180" fill="#374151" stroke="#1f2937" stroke-width="2"/>
+  
+  <!-- New Garage Door -->
+  <rect x="70" y="120" width="260" height="140" fill="url(#newDoorGradient)" stroke="#3b82f6" stroke-width="3"/>
+  
+  <!-- Modern Door Panels -->
+  <line x1="70" y1="155" x2="330" y2="155" stroke="#60a5fa" stroke-width="2"/>
+  <line x1="70" y1="190" x2="330" y2="190" stroke="#60a5fa" stroke-width="2"/>
+  <line x1="70" y1="225" x2="330" y2="225" stroke="#60a5fa" stroke-width="2"/>
+  
+  <!-- Modern Handle -->
+  <rect x="295" y="185" width="12" height="10" rx="2" fill="#1f2937"/>
+  
+  <!-- Installation Tools -->
+  <!-- Drill -->
+  <g transform="translate(320, 50)">
+    <rect x="-3" y="-8" width="6" height="16" fill="url(#installGradient)"/>
+    <rect x="-1" y="-12" width="2" height="8" fill="#6b7280"/>
+    <circle cx="0" cy="-15" r="2" fill="#374151"/>
+  </g>
+  
+  <!-- Level Tool -->
+  <g transform="translate(340, 70) rotate(15)">
+    <rect x="-15" y="-2" width="30" height="4" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
+    <circle cx="0" cy="0" r="1.5" fill="#10b981"/>
+  </g>
+  
+  <!-- Measuring Tape -->
+  <g transform="translate(360, 90)">
+    <rect x="-8" y="-6" width="16" height="12" rx="2" fill="#ef4444"/>
+    <rect x="-6" y="-4" width="12" height="8" fill="#fbbf24"/>
+    <line x1="-4" y1="-2" x2="4" y2="-2" stroke="#374151" stroke-width="0.5"/>
+    <line x1="-4" y1="0" x2="4" y2="0" stroke="#374151" stroke-width="0.5"/>
+    <line x1="-4" y1="2" x2="4" y2="2" stroke="#374151" stroke-width="0.5"/>
+  </g>
+  
+  <!-- Installation Progress Indicators -->
+  <circle cx="100" cy="110" r="4" fill="#10b981"/>
+  <text x="100" y="115" text-anchor="middle" fill="#10b981" font-family="Arial, sans-serif" font-size="12" font-weight="bold">✓</text>
+  
+  <circle cx="200" cy="110" r="4" fill="#10b981"/>
+  <text x="200" y="115" text-anchor="middle" fill="#10b981" font-family="Arial, sans-serif" font-size="12" font-weight="bold">✓</text>
+  
+  <circle cx="300" cy="110" r="4" fill="#fbbf24"/>
+  <text x="300" y="115" text-anchor="middle" fill="#f59e0b" font-family="Arial, sans-serif" font-size="10" font-weight="bold">●</text>
+  
+  <!-- Professional Badge -->
+  <g transform="translate(30, 30)">
+    <rect x="-20" y="-15" width="40" height="30" rx="5" fill="#10b981"/>
+    <text x="0" y="-3" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="8" font-weight="bold">LICENSED</text>
+    <text x="0" y="8" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="8" font-weight="bold">INSTALLER</text>
+  </g>
+  
+  <!-- Sparkle Effects -->
+  <g fill="#fbbf24">
+    <polygon points="380,40 382,45 387,45 383,48 385,53 380,50 375,53 377,48 373,45 378,45" />
+    <polygon points="370,200 371,203 374,203 372,205 373,208 370,206 367,208 368,205 366,203 369,203" />
+    <polygon points="90,50 91,52 93,52 92,53 92,55 90,54 88,55 88,53 87,52 89,52" />
+  </g>
+</svg>

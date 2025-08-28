@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="maintDoorGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0fdf4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dcfce7;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="maintToolGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b5cf6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="#fefefe"/>
+  
+  <!-- Garage Structure -->
+  <rect x="50" y="80" width="300" height="180" fill="#374151" stroke="#1f2937" stroke-width="2"/>
+  
+  <!-- Well-Maintained Garage Door -->
+  <rect x="70" y="120" width="260" height="140" fill="url(#maintDoorGradient)" stroke="#22c55e" stroke-width="2"/>
+  
+  <!-- Clean Door Panels -->
+  <line x1="70" y1="155" x2="330" y2="155" stroke="#16a34a" stroke-width="1"/>
+  <line x1="70" y1="190" x2="330" y2="190" stroke="#16a34a" stroke-width="1"/>
+  <line x1="70" y1="225" x2="330" y2="225" stroke="#16a34a" stroke-width="1"/>
+  
+  <!-- Polished Handle -->
+  <circle cx="300" cy="190" r="8" fill="#fbbf24" stroke="#f59e0b" stroke-width="2"/>
+  <circle cx="300" cy="190" r="4" fill="#fef3c7"/>
+  
+  <!-- Maintenance Tools -->
+  <!-- Oil Can -->
+  <g transform="translate(320, 60)">
+    <ellipse cx="0" cy="5" rx="8" ry="10" fill="url(#maintToolGradient)"/>
+    <rect x="-2" y="-8" width="4" height="8" fill="url(#maintToolGradient)"/>
+    <ellipse cx="0" cy="-8" rx="2" ry="1" fill="#a855f7"/>
+    <path d="M 6 0 Q 12 -3 15 0" stroke="#6b7280" stroke-width="2" fill="none"/>
+  </g>
+  
+  <!-- Cleaning Cloth -->
+  <g transform="translate(340, 80)">
+    <rect x="-8" y="-6" width="16" height="12" rx="2" fill="#fbbf24" opacity="0.8"/>
+    <path d="M -6 -4 Q 0 -2 6 -4 Q 0 0 -6 2 Q 0 4 6 2" fill="#f59e0b" opacity="0.6"/>
+  </g>
+  
+  <!-- Inspection Checklist -->
+  <g transform="translate(360, 100)">
+    <rect x="-10" y="-12" width="20" height="24" fill="white" stroke="#6b7280" stroke-width="1"/>
+    <line x1="-8" y1="-8" x2="-4" y2="-8" stroke="#22c55e" stroke-width="2"/>
+    <text x="-2" y="-6" fill="#22c55e" font-family="Arial, sans-serif" font-size="8">✓</text>
+    <line x1="-8" y1="-2" x2="-4" y2="-2" stroke="#22c55e" stroke-width="2"/>
+    <text x="-2" y="0" fill="#22c55e" font-family="Arial, sans-serif" font-size="8">✓</text>
+    <line x1="-8" y1="4" x2="-4" y2="4" stroke="#22c55e" stroke-width="2"/>
+    <text x="-2" y="6" fill="#22c55e" font-family="Arial, sans-serif" font-size="8">✓</text>
+  </g>
+  
+  <!-- Lubrication Points -->
+  <circle cx="80" cy="130" r="2" fill="#8b5cf6"/>
+  <circle cx="320" cy="130" r="2" fill="#8b5cf6"/>
+  <circle cx="80" cy="250" r="2" fill="#8b5cf6"/>
+  <circle cx="320" cy="250" r="2" fill="#8b5cf6"/>
+  
+  <!-- Maintenance Schedule Badge -->
+  <g transform="translate(30, 30)">
+    <rect x="-25" y="-15" width="50" height="30" rx="5" fill="#8b5cf6"/>
+    <text x="0" y="-3" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="8" font-weight="bold">PREVENTIVE</text>
+    <text x="0" y="8" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="8" font-weight="bold">MAINTENANCE</text>
+  </g>
+  
+  <!-- Quality Indicators -->
+  <g fill="#22c55e">
+    <circle cx="150" cy="100" r="3"/>
+    <text x="150" y="104" text-anchor="middle" fill="#22c55e" font-family="Arial, sans-serif" font-size="10" font-weight="bold">✓</text>
+    
+    <circle cx="200" cy="100" r="3"/>
+    <text x="200" y="104" text-anchor="middle" fill="#22c55e" font-family="Arial, sans-serif" font-size="10" font-weight="bold">✓</text>
+    
+    <circle cx="250" cy="100" r="3"/>
+    <text x="250" y="104" text-anchor="middle" fill="#22c55e" font-family="Arial, sans-serif" font-size="10" font-weight="bold">✓</text>
+  </g>
+  
+  <!-- Shine Effects -->
+  <g fill="#fbbf24" opacity="0.7">
+    <polygon points="120,140 122,145 127,145 123,148 125,153 120,150 115,153 117,148 113,145 118,145" />
+    <polygon points="280,170 281,173 284,173 282,175 283,178 280,176 277,178 278,175 276,173 279,173" />
+    <polygon points="200,230 201,232 203,232 202,233 202,235 200,234 198,235 198,233 197,232 199,232" />
+  </g>
+</svg>
